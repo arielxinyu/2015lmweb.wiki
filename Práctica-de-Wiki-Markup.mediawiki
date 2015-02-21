@@ -1,0 +1,3 @@
+= Práctica de 'Wiki Markup' =
+
+Esto es un ejemplo.
