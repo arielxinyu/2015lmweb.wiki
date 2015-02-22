@@ -1,3 +1,6 @@
-= Práctica de 'Wiki Markup' =
+= Práctica de '''Wiki Markup''' =
 
-Esto es un ejemplo.
+== Enunciado ==
+
+== Fecha de entrega ==
+
