@@ -1,0 +1,6 @@
+=== ¡Bienvenidos! ===
+
+Bienvenidos a la wiki del curso '''Lenguajes de Marcado y Tecnologías Web''' del [http://linguistica.ucm.es Grado de Lingüística y Lenguas Aplicadas] de la [http://www.ucm.es UCM] :-)
+
+Si estás aquí, es probablemente porque tienes que hacer la práctica de ''Wiki Markup'' para la asignatura. Toquetea cuanto quieras.
+
