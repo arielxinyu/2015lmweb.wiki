@@ -1,6 +1,0 @@
-= Práctica de '''Wiki Markup''' =
-
-== Enunciado ==
-
-== Fecha de entrega ==
-
