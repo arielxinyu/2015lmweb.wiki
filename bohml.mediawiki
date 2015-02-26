@@ -69,4 +69,6 @@ My '''favourite colour''' is <ins>green</ins>. My '''eye colour''' is <ins>purpl
 
 At least they are in some imaginary parallel world.
 
-My '''favourite animal''' is the <ins>wolf</ins> [[http://www.tierchenwelt.de/images/stories/fotos/saeugetiere/raubtiere/wolf/wolf.jpg|File:wolf.jpg]]
+My '''favourite animal''' is the <ins>wolf</ins>.
+
+[[http://www.tierchenwelt.de/images/stories/fotos/saeugetiere/raubtiere/wolf/wolf.jpg|File:wolf.jpg]]
