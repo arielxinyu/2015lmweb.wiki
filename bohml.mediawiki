@@ -1,70 +1,70 @@
-== Lisa Bohm ==
+==Lisa Bohm==
 
-=== '' Personal Data '' ===
-''' Date of Birth ''' : 18.03.1993
+===''Personal Data''===
+'''Date of Birth''': 18.03.1993
 
-''' Place of Birth ''' : Germany
+'''Place of Birth''': Germany
 
-''' Current city ''' : Madrid
+'''Current city''': Madrid
 
-''' Studies ''' : [[Look here|https://github.com/vitojph/2015lmweb/wiki/bohml#-studies-]]
-
-
-=== '' Hobbies '' ===
-* Reading
-
-* Sports
-
-** Karate
-
-** Gymnastics
-
-** Skating
-
-* Languages
+'''Studies''': [[Look here|https://github.com/vitojph/2015lmweb/wiki/bohml#-studies-]]
 
 
-=== '' Career Wishes '' ===
+===''Hobbies''===
+*Reading
 
-# Superhero
+*Sports
 
-# Librarian
+**Karate
 
-# World-famous linguist
+**Gymnastics
+
+**Skating
+
+*Languages ([[Look here for more info|https://github.com/vitojph/2015lmweb/wiki/bohml#<ins>languages</ins>]])
+
+
+===''Career Wishes''===
+
+#Superhero
+
+#Librarian
+
+#World-famous linguist
 
 
 
-=== '' Studies '' ===
+===''Studies''===
 
-I have studied a few <ins> languages </ins>, such as
+I have studied a few <ins>languages</ins>, such as
 
-* English
+*English
 
-* Spanish
+*Spanish
 
-* Italian
+*Italian
 
-* Russian
+*Russian
 
-* Chinese
+*Chinese
 
-* French
+*French
 
-* ...
+*...
 
 I won´t bore you too much with it. 
 
-I have also done some official university studies, namely 
+I have also done some <ins>official university studies</ins>, namely 
 
-# Kommunikationswissenschaften
+#Kommunikationswissenschaften
 
-# Lingüística y lenguas aplicadas
+#Lingüística y lenguas aplicadas
 
-FYI, nr 1 was boring. (So maybe I should rather say <s> Kommunikationswissenschaft </s> . <small>That´s why I havn´t bothered translating it either.</small>)
+FYI, nr 1 was boring. (So maybe I should rather say <s>Kommunikationswissenschaft</s>. <small>That´s why I havn´t bothered translating it either.</small>)
 
 
-=== '' Curiosities about me '' ===
+===''Curiosities about me''===
 
-My '''favourite colour''' is <ins>green</ins>. My ''' eye colour ''' is <ins>purple</ins> and my '''hair''' is <ins>silver</ins>.
+My '''favourite colour''' is <ins>green</ins>. My '''eye colour''' is <ins>purple</ins> and my '''hair''' is <ins>silver</ins>.
 
 At least they are in some imaginary parallel world.
