@@ -7,7 +7,7 @@
 
 '''Current city''': Madrid
 
-'''Studies''': [[Look here|https://github.com/vitojph/2015lmweb/wiki/bohml#-studies-]]
+'''Studies''': [[Look here|https://github.com/vitojph/2015lmweb/wiki/bohml#studies]]
 
 
 ===''Hobbies''===
@@ -21,7 +21,7 @@
 
 **Skating
 
-*Languages ([[Look here for more info|https://github.com/vitojph/2015lmweb/wiki/bohml#-studies-]])
+*Languages ([[Look here for more info|https://github.com/vitojph/2015lmweb/wiki/bohml#studies]])
 
 
 ===''Career Wishes''===
