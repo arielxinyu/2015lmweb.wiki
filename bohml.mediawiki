@@ -7,6 +7,8 @@
 
 ''' Current city ''' : Madrid
 
+''' Studies ''' : [[https://github.com/vitojph/2015lmweb/wiki/bohml/_Studies_]]
+
 
 === '' Hobbies '' ===
 * Reading
