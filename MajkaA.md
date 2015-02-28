@@ -21,4 +21,4 @@
 
 <a id="user-content-idiomas" class="anchor" href="#Idiomas" aria-hidden="true"><span class="octicon octicon-link"></span></a><a name="user-content-idiomas"></a><span>[Idiomas]</span>
 
-[[Idiomas]]
+[Idiomas]
