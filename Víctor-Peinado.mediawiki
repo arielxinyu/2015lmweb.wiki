@@ -1,0 +1,13 @@
+=== Lenguajes de Marcado y Tecnologías Web ===
+
+¡Hola! Soy [http://vitojph.github.io Víctor Peinado], el profesor responsable de este curso 2014-2015 de '''Lenguajes de Marcado y Tecnologías Web''' para el [http://filologia.ucm.es/estudios/2014-15/grado-linguisticaylenguasaplicadas Grado de Lingüística y Lenguas Aplicadas en la UCM]. 
+
+Hemos creado varias herramientas para juguetear con los lenguajes de marcado y las tecnologías web que vamos a ir aprendiendo a lo largo del curso, a saber:
+
+* Tenemos este [https://github.com/vitojph/2015lmweb/wiki wiki] alojado [http://www.github.com aquí en GitHub]. Es poca cosa pero nos permite crear, publicar y compartir contenido rápidamente, utilizando varios lenguajes de marcas como [http://en.wikipedia.org/wiki/Help:Wiki_markup Wiki Markup] y [http://daringfireball.net/projects/markdown/syntax Markdown], y lo que es más importante, sin entrar en conflicto con nadie. Úsalo a tu gusto, como campo de pruebas: añade páginas, enlaza contenido, edita y corrige lo que veas. 
+
+* Tenemos también [https://2015lmweb.wordpress.com/ un blog] alojado en [https://wordpress.com WordPress.com] en el que periódicamente iremos publicando entradas de contenido relacionado con la lingüística. Explicaremos en clase cómo vamos a organizar un blog entre cuarenta y pico personas.
+
+* El próximo '''martes 7 de abril''' vamos a participar en [http://inicios.es/2015/lingwiki/ #lingwiki], un ''editatón'' o maratón de edición de Wikipedia que organizan [http://www.uam.es/ss/Satellite/FilosofiayLetras/es/1242658507119/contenidoFinal/Grado_en_Lenguas_Modernas,_Cultura_y_Comunicacion.htm nuestros compañeros de la UAM] con el objetivo de mejorar [http://es.wikipedia.org/wiki/Categor%C3%ADa:Ling%C3%BC%C3%ADstica el contenido relacionado con la Lingüística en la enciclopedia más importante del mundo].
+
+Y seguro que se nos ocurre alguna cosa más :-)
