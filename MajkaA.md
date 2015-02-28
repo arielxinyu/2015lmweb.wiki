@@ -21,7 +21,7 @@
 
 <h3>Estudios</h3>
 [Universidad Complutense de Madrid ](www.ucm.es)
-<h1>Universidad Complutense de Madrid 
+ 
 <h3>Nacionalidad</h3>
 <h3>Hobby</h3>
 <h3>Idiomas</h3>
