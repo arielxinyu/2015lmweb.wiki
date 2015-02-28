@@ -1,23 +1,30 @@
 <table summary="Contents"><tr><td>
 <div>
-<h2>
+<h3>
 <a id="user-content-table-of-contents" class="anchor" href="#table-of-contents" aria-hidden="true"><span        class="octicon octicon-link"></span></a>Tabla de contenidos
 </h2>
 </div>
 
 <ul>
-<a href="Prctica_de_Wiki_Markup"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Agnieszka Majka</br></b></a>
+<a href=Prctica_de_Wiki_Markup><b>Agnieszka Majka<br></br></b></a>
+<br></br>
 
-<li type="square"><a href="#Estudios">Estudios</a></li>
-<li type="square"><a href="#Nacionalidad">Nacionalidad</a></li>
-<li  type="square"><a href="#Hobby">Hobby</a></li>
-<li  type="square"><a href="#Idiomas">Idiomas</a></li>
+<li type=´´square´´><a href="#Estudios">Estudios</a></li>
+<li type=´´square´´><a href="#Nacionalidad">Nacionalidad</a></li>
+<li  type=´´square´´><a href="#Hobby">Hobby</a></li>
+<li  type=´´square´´><a href="#Idiomas">Idiomas</a></li>
 
 </ul>
 
 </td></tr></table>
-<head><title>Estudios p</title></head>
 
+
+<h3>Estudios</h3>
+[Universidad Complutense de Madrid ](www.ucm.es)
+<h1>Universidad Complutense de Madrid 
+<h3>Nacionalidad</h3>
+<h3>Hobby</h3>
+<h3>Idiomas</h3>
 
 
 
