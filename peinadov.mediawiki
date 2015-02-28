@@ -8,6 +8,8 @@ Hemos creado varias herramientas para juguetear con los lenguajes de marcado y l
 
 * Tenemos también [https://2015lmweb.wordpress.com/ un blog] alojado en [https://wordpress.com WordPress.com] en el que periódicamente iremos publicando entradas de contenido relacionado con la lingüística. Explicaremos en clase cómo vamos a organizar un blog entre cuarenta y pico personas.
 
+* Tenemos hasta [https://gitter.im/vitojph/2015lmweb un chat público] en el que podéis intercambiar mensajes escritos en Markdown.
+
 * El próximo '''martes 7 de abril''' vamos a participar en [http://inicios.es/2015/lingwiki/ #lingwiki], un ''editatón'' o maratón de edición de Wikipedia que organizan [http://www.uam.es/ss/Satellite/FilosofiayLetras/es/1242658507119/contenidoFinal/Grado_en_Lenguas_Modernas,_Cultura_y_Comunicacion.htm nuestros compañeros de la UAM] con el objetivo de mejorar [http://es.wikipedia.org/wiki/Categor%C3%ADa:Ling%C3%BC%C3%ADstica el contenido relacionado con la Lingüística en la enciclopedia más importante del mundo].
 
 Y seguro que se nos ocurre alguna cosa más :-)
