@@ -6,7 +6,7 @@
 </div>
 
 <ul>
-<a href="Prctica_de_Wiki_Markup" size="12"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Agnieszka Majka</br></b></a>
+<a href="Prctica_de_Wiki_Markup"><b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Agnieszka Majka</br></b></a>
 
 <li type="square"><a href="#PEPE">Estudios</a></li>
 <li type="square"><a href="#Entrega">Nacionalidad</a></li>
