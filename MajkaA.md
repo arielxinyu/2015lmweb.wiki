@@ -26,6 +26,7 @@
 <h3>Nacionalidad</h3>
 <br>Polaca<br>
 <h3>Hobby</h3>
+
 <h3>Idiomas</h3>
 <ul>
 <li type="disc">Polaco</li> 
