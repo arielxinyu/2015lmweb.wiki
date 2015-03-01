@@ -23,16 +23,17 @@
 <A HREF="http://www.ucm.es/">Universidad Complutense de Madrid</A>
 <br/>Cursando Grado en Linguística y las Lenguas Aplicadas en la Universidad Complutense de Madrid<br/> 
 <A HREF="http://www.ucm.es/estudios/grado-linguisticaylenguasaplicadas/">Linguística y Las Lenguas Aplicadas</A>
-<h3>Nacionalidad</h3>
-<br>Polaca<br>
-<h3>Hobby</h3>
-
-<h3>Idiomas</h3>
+<h3><Nacionalidad</h3>
+Polaca
+<h3>Hobby</h3> 
+Algunas de mis aficiones favoritas son: los viajes, hacer deporte.... 
+<br>
+![viaje](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyL23rL_BZoXgysmYEGpYpu6id96JKT3EtppF-S7VwWiJEM5tHOQ)
+![deporte](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGqzzaW3OPl-JvtahnaFBHVDdD08Iaf1bixLGC0IF6yUW4N0Il)
+<h3><a name="Idiomas">Idiomas</a></h3>
 <ul>
 <li type="disc">Polaco</li> 
 <li type="disc">Español</li>
 <li type="disc">Ingles</li>
 <ul>
-
-
 
