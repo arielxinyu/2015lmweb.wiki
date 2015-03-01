@@ -19,7 +19,7 @@
 </td></tr></table>
 
 
-<h3>Estudios</h3>
+<h3><a name="Estudios">Estudios</h3>
 <A HREF="http://www.ucm.es/">Universidad Complutense de Madrid</A>
 <br/>Cursando Grado en Linguística y las Lenguas Aplicadas en la Universidad Complutense de Madrid<br/> 
 <A HREF="http://www.ucm.es/estudios/grado-linguisticaylenguasaplicadas/">Linguística y Las Lenguas Aplicadas</A>
