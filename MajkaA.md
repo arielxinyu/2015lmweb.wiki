@@ -23,9 +23,9 @@
 <A HREF="http://www.ucm.es/">Universidad Complutense de Madrid</A>
 <br/>Cursando Grado en Linguística y las Lenguas Aplicadas en la Universidad Complutense de Madrid<br/> 
 <A HREF="http://www.ucm.es/estudios/grado-linguisticaylenguasaplicadas/">Linguística y Las Lenguas Aplicadas</A>
-<h3><Nacionalidad</h3>
-Polaca
-<h3>Hobby</h3> 
+<h3><a name="Nacionalidad">Nacionalidad</h3>
+Lugar de nacimiento:Polonia  
+<h3><a name="Hobby">Hobby</h3> 
 Algunas de mis aficiones favoritas son: los viajes, hacer deporte.... 
 <br>
 ![viaje](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyL23rL_BZoXgysmYEGpYpu6id96JKT3EtppF-S7VwWiJEM5tHOQ)
