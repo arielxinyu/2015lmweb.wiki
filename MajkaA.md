@@ -20,12 +20,18 @@
 
 
 <h3>Estudios</h3>
-[Universidad Complutense de Madrid ](www.ucm.es)
- 
+<A HREF="http://www.ucm.es/">Universidad Complutense de Madrid</A>
+<br/>Cursando Grado en Linguística y las Lenguas Aplicadas en la Universidad Complutense de Madrid<br/> 
+<A HREF="http://www.ucm.es/estudios/grado-linguisticaylenguasaplicadas/">Linguística y Las Lenguas Aplicadas</A>
 <h3>Nacionalidad</h3>
+<br>Polaca<br>
 <h3>Hobby</h3>
 <h3>Idiomas</h3>
-
+<ul>
+<li type="disc">Polaco</li> 
+<li type="disc">Español</li>
+<li type="disc">Ingles</li>
+<ul>
 
 
 
