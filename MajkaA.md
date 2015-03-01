@@ -20,11 +20,13 @@
 
 
 <h3><a name="Estudios">Estudios</h3>
-<A HREF="http://www.ucm.es/">Universidad Complutense de Madrid</A>
+Univesidad de Complutense en Madrid,se localiza en el campus que se llama "Ciudad Universitaria".Podemos encontrar varias facultades, bibliotecas,polideportivos ... Una de las mayores universidades en el mundo. 
+<br/><A HREF="http://www.ucm.es/">Universidad Complutense de Madrid</A>
 <br/>Cursando Grado en Linguística y las Lenguas Aplicadas en la Universidad Complutense de Madrid<br/> 
 <A HREF="http://www.ucm.es/estudios/grado-linguisticaylenguasaplicadas/">Linguística y Las Lenguas Aplicadas</A>
 <h3><a name="Nacionalidad">Nacionalidad</h3>
-Lugar de nacimiento:Polonia  
+Lugar de nacimiento:Polonia<br> 
+![Polonia](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgJYTIJ9-RtxPK8ASr-GYV5lzw8m0U9j0vepJ1q8GAkICI3Zpn)
 <h3><a name="Hobby">Hobby</h3> 
 Algunas de mis aficiones favoritas son: los viajes, hacer deporte.... 
 <br>
