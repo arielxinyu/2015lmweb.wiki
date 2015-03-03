@@ -26,7 +26,7 @@ Lugar de nacimiento:Polonia
 <h3><a name="Hobby">Hobby</a></h3> 
 Algunas de mis aficiones favoritas son: los viajes, hacer deporte.... 
 
-[[File:http://www.elsauzal.es/pub/imagenes/ampliada/imagenes_Deportes_Escuelas_y_Promocion_75b1799e.jpg]]
+[[http://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyL23rL_BZoXgysmYEGpYpu6id96JKT3EtppF-S7VwWiJEM5tHOQ]]
 
 <h3><a name="Idiomas">Idiomas</a></h3>
 
