@@ -1,0 +1,28 @@
+=Lingüística computacional=
+
+[[http://www.gelbukh.com/clbook/Computational-Linguistics-small.jpg]] [http://www.gelbukh.com/clbook/ Lingüística Computacional ''(Libro introductorio de lingüística Computacional)'']
+
+La '''lingüística computacional''' es un campo interdiciplinario entre el modelado basado en reglas y modelado estadístico del lenguaje natural desde una perspectiva computacional. Dicho modelado no se centra en ninguna de las áreas de la lingüística en particular, sino que es un campo interdisciplinar, en el que participan lingüistas e informáticos especializados en ''inteligencia artificial'', ''psicólogos cognoscitivos'' y ''expertos en lógica'', entre otros.
+
+*Algunas de las áreas de estudio de la ''lingüística computacional'' son:
+
+** [http://es.wikipedia.org/wiki/Corpus_ling%C3%BC%C3%ADstico Corpus lingüístico] asistido por ordenador.
+** Diseño de [http://es.wikipedia.org/wiki/Analizador_sint%C3%A1ctico analizadores sintácticos] (en inglés: parser), para [http://es.wikipedia.org/wiki/Lenguaje_natural lenguajes naturales].
+** Diseño de [http://es.wikipedia.org/wiki/Etiquetado_gramatical etiquetadores] o [http://es.wikipedia.org/wiki/Lematizaci%C3%B3n lematizadores], tales como el POS-tagger.
+**Definición de '''lógicas especializadas''' que sirvan como fuente para el [http://es.wikipedia.org/wiki/Procesamiento_de_lenguajes_naturales Procesamiento de Lenguajes Naturales].
+** Estudio de la posible relación entre '''lenguajes formales y naturales'''.
+** [http://es.wikipedia.org/wiki/Traducci%C3%B3n_autom%C3%A1tica Traducción automática].
+
+
+
+==Orígenes==
+
+La '''lingüística computacional''' surgió en los EE. UU. en los años 1950 como un esfuerzo para obtener computadoras capaces de traducir textos automáticamente de lenguas extranjeras al inglés, particularmente de revistas científicas rusas. Surgió como resultado de las aseveraciones de Warren Weaver, quien veía en la traducción una forma de descifrado. Cuando la [http://es.wikipedia.org/wiki/Inteligencia_artificial inteligencia artificial] apareció en la década de los sesenta, la lingüística computacional se convirtió en una rama de la IA, tratando con el nivel de comprensión humano y la producción de los lenguajes naturales.
+
+Para traducir un lenguaje en otro, se observó que uno tenía que entender la '''sintaxis''' de ambos lenguajes, al menos en el nivel de morfología (''la sintaxis de las palabras'') y las frases enteras. Para entender la sintaxis, uno debe entender la ''semántica del vocabulario'' y ''la pragmática del lenguaje''. Lo que empezó como un esfuerzo para traducir textos se convirtió en una disciplina encargada de entender cómo representar y procesar el lenguaje natural individual usando ordenadores.
+
+Este tipo de estudios se conocen también como lingüística de corpus, ya que la denominación "''computacional''" puede prestarse a confusión.
+
+*La lingüística computacional se ha dividido en dos [http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica_computacional#Ramas_de_estudio ramas de estudio] .
+
+* [http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica_computacional#Aplicaciones_de_la_ling.C3.BC.C3.ADstica_computacional Listado de aplicaciones de la lingüística computacional]
