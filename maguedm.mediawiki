@@ -1,6 +1,22 @@
 = Sintagma adjetivo complemento del nombre =
 
- Es el complemento más común de un ’’’núcleo N(sustantivo)’’’ de un SN y puede tener una realización nuclear o sintagmática. Existen diferentes grupos y subgrupos: 
+Es el complemento más común de un ’’’núcleo N(sustantivo)’’’ de un [http://es.wikipedia.org/wiki/Sintagma_nominal Sintagma nominal] y puede tener una realización nuclear o sintagmática. Existen diferentes grupos y subgrupos: 
 
 * Adjetivos relacionales
-**
+** Adjetivos temáticos
+** Adjetivos clasificativos 
+* Adjetivos calificativos
+** Adjetivos descriptivos 
+** Adjetivos valorativos 
+
+== Adjetivos relacionales ==
+
+=== Adjetivos temáticos ===
+
+=== Adjetivos clasificativos ===
+
+== Adetivos calificativos ==
+
+=== Adjetivos descriptivos ===
+
+=== Adjetivos valorativos ===
