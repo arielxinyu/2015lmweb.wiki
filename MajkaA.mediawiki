@@ -22,11 +22,14 @@ Cursando Grado en Linguística y las Lenguas Aplicadas en la Universidad Complut
 <h3><a name="Nacionalidad">Nacionalidad</a></h3>
 
 Lugar de nacimiento:Polonia
+<br>
+[[http://www.bursa.krakow.pl/img/mapa_polska.gif]]
 
 <h3><a name="Hobby">Hobby</a></h3> 
 Algunas de mis aficiones favoritas son: los viajes, hacer deporte.... 
 
-[[http://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyL23rL_BZoXgysmYEGpYpu6id96JKT3EtppF-S7VwWiJEM5tHOQ]]
+[[http://viajes.ilunion.com/sites/default/files/guia_viaje_transparente.gif]]
+[[http://www.latostadora.com/generados/tiendas/11290/dibujos/140597.jpg]]
 
 <h3><a name="Idiomas">Idiomas</a></h3>
 
