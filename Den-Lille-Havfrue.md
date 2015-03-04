@@ -13,3 +13,8 @@ _esto va a quedar maravillosísimo_
  - Medio feo
  - Aceptable
 - Fatal, buah.
+
+A ver, sigamos evaluando. ¿Os gustan las tortitas con sirope de arce? A mí sí porque:
+1. Alimentan, por tanto no tienes por qué morir joven.
+2. Son gorditas y blanditas, y a todo el mundo le gusta lo blandito y gordito. Son como pandas comestibles.
+3. El azúcar te da energía para que puedas dar saltitos y collejas a tu mejor amigo.
