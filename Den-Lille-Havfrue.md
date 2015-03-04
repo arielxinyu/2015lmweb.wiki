@@ -14,7 +14,7 @@ _esto va a quedar maravillosísimo_
  - Aceptable
 - Fatal, buah.
 
-A ver, sigamos evaluando. ¿Os gustan las tortitas con sirope de arce? A mí sí porque:
+*A ver, sigamos evaluando. ¿Os gustan las tortitas con sirope de arce? A mí sí porque:*
 
 1. Alimentan, por tanto no tienes por qué morir joven.
 
