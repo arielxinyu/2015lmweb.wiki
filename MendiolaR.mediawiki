@@ -27,3 +27,4 @@ Este tipo de estudios se conocen también como lingüística de corpus, ya que l
 *La lingüística computacional se ha dividido en dos [http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica_computacional#Ramas_de_estudio ramas de estudio] .
 
 * [http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica_computacional#Aplicaciones_de_la_ling.C3.BC.C3.ADstica_computacional Listado de aplicaciones de la lingüística computacional]
+
