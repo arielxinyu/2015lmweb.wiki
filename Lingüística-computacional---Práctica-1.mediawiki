@@ -1,6 +1,7 @@
 =Lingüística computacional=
 
-[[http://www.gelbukh.com/clbook/Computational-Linguistics-small.jpg]] [http://www.gelbukh.com/clbook/ Lingüística Computacional ''(Libro introductorio de lingüística Computacional)'']
+[[http://www.gelbukh.com/clbook/Computational-Linguistics-small.jpg]] 
+[http://www.gelbukh.com/clbook/ Lingüística Computacional ''(Libro introductorio de lingüística Computacional)'']
 
 La '''lingüística computacional''' es un campo interdiciplinario entre el modelado basado en reglas y modelado estadístico del lenguaje natural desde una perspectiva computacional. Dicho modelado no se centra en ninguna de las áreas de la lingüística en particular, sino que es un campo interdisciplinar, en el que participan lingüistas e informáticos especializados en ''inteligencia artificial'', ''psicólogos cognoscitivos'' y ''expertos en lógica'', entre otros.
 
