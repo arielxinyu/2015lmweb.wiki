@@ -1,7 +1,7 @@
 Este texto contiene un [enlace a la web de la UCM](http://www.umc.es.com) y escríbeme a PepitoRodriguez@gmail.com
 
 
-![Tío Sam](C:\Users\fildocprf.AULA.025\Desktop\tiosam.jpg)
+![Tío Sam](http://es.wikipedia.org/wiki/T%C3%ADo_Sam#mediaviewer/File:Unclesamwantyou.jpg)
 
 Voy a comprar:
 
