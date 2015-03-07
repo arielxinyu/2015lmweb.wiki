@@ -14,6 +14,8 @@
 ==Estilo==
 En sus primeros relatos, Hemingway todavía estaba experimentando con su estilo de escritura, evitando utilizar una sintaxis compleja; de hecho, el 70% de sus enunciados eran oraciones simples. Baker cree que, como Hemingway empezó como escritor de cuentos, aprendió a «obtener el máximo del mínimo, cómo podar el lenguaje, cómo multiplicar la intensidad y cómo decir nada más que la verdad de una manera que permitió contar más que la verdad». Hemingway denominó su estilo la teoría del iceberg: los hechos flotan sobre el agua; la estructura de soporte y el simbolismo operan fuera de vista. El concepto de la teoría del iceberg, también se conoce como la «teoría de la omisión». Hemingway creía que el escritor puede describir una cosa mientras que una cosa totalmente diferente esté ocurriendo por debajo de la superficie.
 
+Aún así, la sencillez de la prosa es engañosa. Zoe Trodd cree que Hemingway elaboró frases esqueléticas en respuesta a la observación de Henry James de que la Primera Guerra Mundial había «agotado las palabras». Hemingway ofrece una realidad fotográfica «multi-focal». Su teoría del iceberg, de la omisión, es la base sobre la que construye. La sintaxis, que carece de conjunciones subordinantes, crea sentencias estáticas. El estilo de la «instantánea fotográfica» crea un collage de imágenes.
+
 ==Temas==
 # Amor
 # Guerra
@@ -25,3 +27,30 @@ A continuación se añade un fragmento que les invita a pensar sobre qué tema t
 <code>El mundo quiebra a los individuos, y, en la mayoría, se les forma cal en el lugar de la fractura; pero a los que no quieren dejarse doblegar entonces, a éstos, el mundo los mata. Mata indistintamente a los muy buenos, y a los muy dulces, y a los muy valientes. Si usted no se encuentra entre éstos, también lo matará, pero en este caso tardará más tiempo... (Adiós a las armas)</code>
 
 ==Obras selectas==
+'''''Novelas'''''
+
+*Aguas primaverales (The Torrents of Spring, 1926)
+*Fiesta (The Sun Also Rises, 1926)
+*Adiós a las armas (A Farewell to Arms, 1929)
+*Tener y no tener (To Have and Have Not, 1937)
+*Por quién doblan las campanas (For Whom the Bell Tolls, 1940)
+*Al otro lado del río y entre los árboles (Across the River and into the Trees, 1950)
+*El viejo y el mar (The Old Man and the Sea, 1952)
+*Islas en el golfo [o Islas a la deriva] (Islands in the Stream, 1970)
+*Al romper el alba (True at First Light, 1999)
+*El jardín del Edén (The Garden of Eden, 1986)
+
+'''''Relatos'''''
+
+*Tres relatos y diez poemas (Three Stories and Ten Poems, 1923)
+*En nuestro tiempo (In Our Time, 1925)
+*Hombres sin mujeres (Men Without Women, 1927)
+*El ganador no se lleva nada (Winner take Nothing, 1933)
+*La quinta columna y los primeros cuarenta y nueve relatos (The Fifth Column and the First Forty-Nine Stories, 1938).
+*Nick Adams (The Nick Adams Stories, 1972)
+
+'''''Otras'''''
+
+*Muerte en la tarde (Death in the Afternoon, (1932)
+*París era una fiesta (A Moveable Feast, 1964)
+*El verano peligroso (The Dangerous Summer, 1985)
