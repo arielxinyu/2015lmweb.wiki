@@ -2,15 +2,25 @@
 
 [[http://www.nndb.com/people/790/000022724/loc-hemmingway-2.jpg]]
 
-''The best way to find out if you can trust somebody is to trust them''
+''The best way to find out if you can trust somebody is to trust them.''
 
 
 ==Datos personales==
-*'''Lugar de nacimiento:''' Illinois, Estados Unidos
-*'''Fecha de nacimiento:''' 21 de julio de 1899
-*'''Ocupación:''' Escritor y periodista
+*'''Nacimiento:''' 21 de julio de 1899 en Illinois, Estados Unidos
+*'''Fallecimiento:''' 2 de julio de 1961 en Idaho, Estados Unidos
+*'''Ocupación:''' Corresponsal de guerra, guinista, escritor, autor, novelista, dramaturgo y periodista
 *'''Premios:''' Premio Pullitzer, Premio Nobel de Literatura y Estrella de Bronce
 
-==Estilo y temas de sus obras==
+==Estilo==
+
+==Temas==
+# Amor
+# Guerra
+# Naturaleza
+# Pérdida
+
+A continuación un fragmento que les invita a pensar sobre qué tema trata:
+
+<code>Siempre me han confundido las palabras: sagrado, glorioso, sacrificio, y la expresión "en vano"... No había visto nada sagrado, y lo que llamaban glorioso no tenía gloria, y los sacrificios recordaban los mataderos de Chicago... Las palabras abstractas como gloria, honor, valentía o santidad eran incidentes, comparadas con los nombres de los ríos, con los números de los regimientos, con las fechas. (Adiós a las armas)</code>
 
 ==Obras selectas==
