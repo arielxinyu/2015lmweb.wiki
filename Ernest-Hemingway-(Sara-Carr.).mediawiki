@@ -64,5 +64,6 @@ A continuación se añade un fragmento que les invita a pensar sobre qué tema t
 # Se casó cuatro veces.
 # Algunos períodicos erróneamente anunciaron su muerte en 1950, después de que el escritor se viera envuelto en dos accidentes aéreos en África. Las heridas que sufrió le dejaron secuelas mentales que, más tarde, darían lugar a su depresión que culminó en suicidio.
 # No fue el único en suicidarse en su familia, ya que después también se quitó la vida su padre, su hermano, su hermana e, incluso, su nieta Margaux.
-# También visitó España y, por lo visto, le gustó mucho la tauromaquia.
-[[http://static.donquijote.org/images/tops/520/hemingway-spain.jpg]]
+# También visitó España y, por lo visto, le gustó mucho la tauromaquia [[http://static.donquijote.org/images/tops/520/hemingway-spain.jpg]]
+# Hemingway vivió mucho tiempo en Cuba por lo que dominaba bastante bien el español como se puede ver en este [https://www.youtube.com/watch?v=WZmjoE6y168 vídeo de Youtube].
+# Por último, una película de Woody Allen, ganadora de un Óscar, nos lleva atrás en el tiempo juntando a grandes escritores como es Hemingway y Fitzgeral, entre otros. Esta película es [https://es.wikipedia.org/wiki/Medianoche_en_Par%C3%ADs ''Medianoche en París''] y pinchando [https://www.youtube.com/watch?v=QHLQrs1NjD8 aquí] podréis ver Corey Stoll representando a Hemingway y hablando del amor.
