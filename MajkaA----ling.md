@@ -7,9 +7,9 @@
 
 <lu>
 <li type=square><a href="#¿Qué es la sociolingüística?">¿Que es la sociolingüística?</a></li>
-<li type="square"><a href="#Lenguaje e identidad">Lenguaje e identidad</a></li>
-<li  type="square"><a href="#Tipos de marcadores lingüísticos">Tipos de marcadores lingüísticos</a></li>
-<li  type="disc"><a href="#Marcación social y variedad estándar ">Marcación social y variedad estándar</a></li>
+<li type=square><a href="#Lenguaje e identidad">Lenguaje e identidad</a></li>
+<li  type=square><a href="#Tipos de marcadores lingüísticos">Tipos de marcadores lingüísticos</a></li>
+<li  type=square><a href="#Marcación social y variedad estándar ">Marcación social y variedad estándar</a></li>
 </lu>
 
 
