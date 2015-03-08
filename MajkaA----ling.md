@@ -1,1 +1,1 @@
-sintagma
+Agnieszka Majka
