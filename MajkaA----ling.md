@@ -1,6 +1,5 @@
 <h3>
 <a id="user-content-table-of-contents" class="anchor" href="#table-of-contents" aria-hidden="true"><span        class="octicon octicon-link"></span></a>Tabla de contenidos
-
 </h3>
 <br><h5> AGNIESZKA MAJKA </h5></br>
 
