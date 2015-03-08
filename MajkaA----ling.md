@@ -15,8 +15,7 @@
 
 <br><br>
 ![personas](http://img.scoop.it/FW-KegjgKv0HyRAnYGkeLDl72eJkfbmt4t8yenImKBVvK0kTmF0xjctABnaLJIm9)
-<br></h4>La [sociolingüística](http://es.wikipedia.org/wiki/Socioling%C3%BC%C3%ADstica) es un campo, que se dedica a estudiar estrecha relación existente entre lenguaje y sociedad.Estudia las distintas variantes lingüística que se dan en grupos humanos separables por ciertas variables sociales como:<br>
-* la religión
-   
+<br>La [sociolingüística](http://es.wikipedia.org/wiki/Socioling%C3%BC%C3%ADstica) es un campo, que se dedica a estudiar estrecha relación existente entre lenguaje y sociedad.Estudia las distintas variantes lingüística que se dan en grupos humanos separables por ciertas variables sociales como:<br>
+ 
 
 
