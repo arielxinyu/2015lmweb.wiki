@@ -1,6 +1,6 @@
 = Sintagma adjetivo complemento del nombre =
 
-Es el complemento más común de un ’’’núcleo N(sustantivo)’’’ de un [http://es.wikipedia.org/wiki/Sintagma_nominal Sintagma nominal] y puede tener una realización nuclear o sintagmática. Existen diferentes grupos y subgrupos: 
+Es el complemento más común de un '''núcleo N(sustantivo)''' de un [http://es.wikipedia.org/wiki/Sintagma_nominal Sintagma nominal] y puede tener una realización nuclear o sintagmática. Existen diferentes grupos y subgrupos: 
 
 * Adjetivos relacionales
 ** Adjetivos temáticos
@@ -12,25 +12,25 @@ Es el complemento más común de un ’’’núcleo N(sustantivo)’’’ de u
 == Adjetivos relacionales ==
 Caracteriza al referente del sustantivo que complementa por su relación con un referente o entidad distintos. Aparece en forma nuclear, ya que no admite complementos y no puede ser modificado por un cuantificador. Normalmente se pospone al sustantivo. 
 
-Ejemplos: ’’Paterno’’, ’’agrario’’
+Ejemplos: ''Paterno'', ''agrario''
 === Adjetivos temáticos ===
 Este tipo de adjetivo es un subgrupo o subclase de los adjetivos relacionales. Son aquellos que se forman con Nombres eventivos y representan los papeles temáticos propios de los argumentos seleccionados por el evento que el Nombre expresa. 
 
-Ejemplos: La investigación ’’bíblica’’ ’’espiscopal’’.
+Ejemplos: La investigación ''bíblica'' ''espiscopal''.
 === Adjetivos clasificativos ===
 Los adjetivos clasificativos son los que delimitan la intensión del sustantivo que complementan, no mediante algún tipo de cualidad intrínseca, sino mediante su adscripción a una clase.
 
-Ejemplos: Francés, lingüístico.
+Ejemplos: ''Francés'', ''lingüístico''.
 == Adetivos calificativos ==
 Los adjetivos calificativos se dividen en descriptivos y valorativos. 
 === Adjetivos descriptivos ===
 Expresan cualidades o características objetivas del Nombre que complementan. En cuanto a su posición, suelen estar detrás del Nombre. Muchos admiten cuantificación. 
 
-Ejemplos: Pequeño, rubio, azul, calvo.
+Ejemplos: ''Pequeño'', ''rubio'', ''azul'', ''calvo''.
 === Adjetivos valorativos ===
 Expresan cualidades o características subjetivas del Nombre que complementan. Su expansión sintagmática mediante la cuantificación o bien a través de otros procedimientos es más bien poco frecuente. No obstante, admiten normalmente la cuantificación, y se suelen anteponer al Nombre. 
 
-Ejemplo: excelente, mediocre.
+Ejemplo: ''excelente'', ''mediocre''.
 
 == Bibliografía ==
- 
+ *Leborans, M Jesús. Los sintagmas del español. I. El sintagma nominal. 
