@@ -8,8 +8,9 @@
 ''' Lugar de nacimiento ''': Madrid, España
 
 == Aficiones ==
-# ''' Lectura '''
+# ''' Lectura ''' 
 
-# ''' Música ''' 
+# ''' Música ''' [[https://www.youtube.com/watch?v=FQ2yXWi0ppw]]
 
 # ''' Artes plásticas ''' 
+
