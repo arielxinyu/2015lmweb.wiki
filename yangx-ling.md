@@ -69,12 +69,11 @@ Información académica: [enlace a la web de Wekipedia](http://es.wikipedia.org/
         - Propiedades características de las implicaturas conversacionales
     - Algunas críticas
 
- |--------|----------|:----:|---------:|
- | Nombre | Apellido | Edad | Teléfono |
- | Pepe | Schmidt | 23 | +34 62222222 |
- | Anne | Sánchez | 66 | 800 23 23 23 |
- | Juan Froilán | De Todos los Santos | 17 | (310) 555 2323 |
- | John | Connor | 42 | 02.112233 |
+|--------|----------|:----:|---------:|
+| Nombre | Apellido | Edad | Teléfono |
+| Pepe | Schmidt | 23 | +34 62222222 |
+| Anne | Sánchez | 66 | 800 23 23 23 |
+| John | Connor | 42 | 02.112233 |
 
 Para más información, visita <http://es.thefreedictionary.com/pragm%C3%A1tica> o escribe
 un mensaje a <ariel.brasy.young@gmail.com>.
